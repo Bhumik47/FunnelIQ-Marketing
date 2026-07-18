@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book demo — FunnelIQ</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="demo">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features">Features</a>
+        <a href="./pricing.html" data-nav="Pricing">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo" aria-current="page">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial">Start trial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active form-page">
+        <div class="form-card">
+          <p class="eyebrow">Founder demo</p>
+          <h2>Show us your funnel. We’ll show you where to inspect.</h2>
+          <form id="demo-form">
+            <label>
+              <span>Name</span>
+              <input name="name" placeholder="Aarav Sharma" required />
+            </label>
+            <label>
+              <span>Work email</span>
+              <input name="email" type="email" placeholder="aarav@company.com" required />
+            </label>
+            <label>
+              <span>Biggest conversion worry</span>
+              <select name="worry">
+                <option>Checkout drop-off</option>
+                <option>Signup activation</option>
+                <option>Campaign quality</option>
+                <option>Slow mobile conversion</option>
+              </select>
+            </label>
+            <button class="button button-primary" type="submit">Request demo</button>
+          </form>
+          <p class="form-note" id="demo-result" role="status"></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

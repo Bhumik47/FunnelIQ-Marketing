@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Features — FunnelIQ</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="features">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features" aria-current="page">Features</a>
+        <a href="./pricing.html" data-nav="Pricing">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial">Start trial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active split-section">
+        <div>
+          <p class="eyebrow">Features</p>
+          <h2>Everything points back to the drop-off.</h2>
+          <p>
+            FunnelIQ is designed for the moment after a founder asks, “why did
+            conversion fall?” Every surface keeps the investigation moving.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="./pricing.html" data-nav="Features pricing">
+              See pricing
+            </a>
+            <a class="button button-secondary" href="./demo.html" data-nav="Features demo">
+              Book demo
+            </a>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <span class="icon">01</span>
+            <h3>Step visitors</h3>
+            <p>Click any funnel step and inspect the visitors behind it.</p>
+          </article>
+          <article>
+            <span class="icon">02</span>
+            <h3>User journeys</h3>
+            <p>See the actual session timeline before and after conversion.</p>
+          </article>
+          <article>
+            <span class="icon">03</span>
+            <h3>Segment breakdowns</h3>
+            <p>Compare campaign, device, referrer, browser, and page paths.</p>
+          </article>
+          <article>
+            <span class="icon">04</span>
+            <h3>Performance signals</h3>
+            <p>Connect Web Vitals to dropped and converted populations.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

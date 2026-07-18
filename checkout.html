@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout — FunnelIQ</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="checkout">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features">Features</a>
+        <a href="./pricing.html" data-nav="Pricing">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial">Start trial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active checkout">
+        <div class="checkout-card">
+          <div>
+            <p class="eyebrow">Checkout</p>
+            <h2>Growth plan trial</h2>
+            <p>
+              This fake checkout creates realistic funnel events for your
+              FunnelIQ demo.
+            </p>
+          </div>
+          <div class="checkout-summary">
+            <span>Growth plan</span>
+            <strong>$0 today</strong>
+            <small>14-day trial, then $79/mo</small>
+          </div>
+          <div class="checkout-actions">
+            <button class="button button-secondary" id="simulate-issue">
+              Simulate checkout issue
+            </button>
+            <button class="button button-primary" id="complete-trial">
+              Start trial
+            </button>
+          </div>
+          <p class="form-note" id="checkout-result" role="status"></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

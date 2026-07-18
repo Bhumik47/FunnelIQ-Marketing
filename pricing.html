@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pricing — FunnelIQ</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="pricing">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features">Features</a>
+        <a href="./pricing.html" data-nav="Pricing" aria-current="page">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial">Start trial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active pricing">
+        <div class="section-heading">
+          <p class="eyebrow">Pricing</p>
+          <h2>Start small. Diagnose the expensive leaks first.</h2>
+          <p>No fake enterprise maze. Pick a plan and start watching journeys.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <p class="plan">Starter</p>
+            <h3>$19<span>/mo</span></h3>
+            <p>For founders validating one website.</p>
+            <ul>
+              <li>3 funnels</li>
+              <li>10k events/month</li>
+              <li>Journey explorer</li>
+            </ul>
+            <a class="button button-secondary" href="./signup.html?plan=starter" data-plan="starter">
+              Choose Starter
+            </a>
+          </article>
+          <article class="price-card highlighted">
+            <p class="plan">Growth</p>
+            <h3>$79<span>/mo</span></h3>
+            <p>For teams running campaigns and experiments.</p>
+            <ul>
+              <li>Unlimited funnels</li>
+              <li>250k events/month</li>
+              <li>Insights and breakdowns</li>
+            </ul>
+            <a class="button button-primary" href="./signup.html?plan=growth" data-plan="growth">
+              Choose Growth
+            </a>
+          </article>
+          <article class="price-card">
+            <p class="plan">Scale</p>
+            <h3>$199<span>/mo</span></h3>
+            <p>For high-traffic teams that need deeper diagnosis.</p>
+            <ul>
+              <li>1M events/month</li>
+              <li>Priority support</li>
+              <li>Advanced retention</li>
+            </ul>
+            <a class="button button-secondary" href="./signup.html?plan=scale" data-plan="scale">
+              Choose Scale
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Start trial — FunnelIQ</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="signup">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features">Features</a>
+        <a href="./pricing.html" data-nav="Pricing">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial" aria-current="page">
+          Start trial
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active form-page">
+        <div class="form-card">
+          <p class="eyebrow">Start trial</p>
+          <h2>Create your FunnelIQ trial workspace.</h2>
+          <form id="signup-form">
+            <label>
+              <span>Company website</span>
+              <input name="website" placeholder="https://example.com" required />
+            </label>
+            <label>
+              <span>Monthly visitors</span>
+              <select name="traffic">
+                <option>Under 10k</option>
+                <option>10k–100k</option>
+                <option>100k–1M</option>
+                <option>Over 1M</option>
+              </select>
+            </label>
+            <button class="button button-primary" type="submit">
+              Continue to checkout
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

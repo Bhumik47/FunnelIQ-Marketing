@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trial started — FunnelIQ</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="success">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features">Features</a>
+        <a href="./pricing.html" data-nav="Pricing">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial">Start trial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active success">
+        <div class="success-card">
+          <span class="success-icon">✓</span>
+          <p class="eyebrow">Trial started</p>
+          <h2>Your FunnelIQ trial is ready.</h2>
+          <p>
+            In the real product, this is where a founder installs the SDK and
+            creates their first funnel.
+          </p>
+          <a class="button button-primary" href="./index.html" data-nav="Back home">
+            Back to homepage
+          </a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

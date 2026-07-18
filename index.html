@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FunnelIQ — Find where your website loses customers</title>
+    <meta
+      name="description"
+      content="FunnelIQ helps founders find funnel drop-off, inspect visitor journeys, and diagnose conversion friction."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="http://localhost:3000/sdk.min.js"
+      data-key="ft_live_REPLACE_WITH_YOUR_PROJECT_KEY"
+      data-api-url="http://localhost:4000/api/v1"
+      data-performance="true"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <a class="brand" href="./index.html" data-nav="Home">
+        <span class="brand-mark">FIQ</span>
+        <span>FunnelIQ</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./features.html" data-nav="Features">Features</a>
+        <a href="./pricing.html" data-nav="Pricing">Pricing</a>
+        <a href="./demo.html" data-nav="Book demo">Book demo</a>
+        <a class="nav-cta" href="./signup.html" data-nav="Start trial">
+          Start trial
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view view-active hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Funnel diagnosis for growing websites</p>
+          <h1>Find the exact step where customers lose confidence.</h1>
+          <p>
+            FunnelIQ connects funnel drop-off to visitors, journeys, campaign
+            context, performance signals, and evidence-backed insights.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="./signup.html" data-nav="Hero start trial">
+              Start free trial
+            </a>
+            <a class="button button-secondary" href="./demo.html" data-nav="Hero book demo">
+              Book a founder demo
+            </a>
+            <a class="button button-secondary" href="./spa.html" data-nav="Open SPA demo">
+              Test SPA version
+            </a>
+          </div>
+          <div class="proof-row" aria-label="Product proof points">
+            <span>Funnels</span>
+            <span>Journeys</span>
+            <span>Drop-off evidence</span>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="FunnelIQ product preview">
+          <div class="panel-header">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="metric-strip">
+            <article>
+              <span>Largest drop-off</span>
+              <strong>Checkout</strong>
+              <small>42 visitors lost</small>
+            </article>
+            <article>
+              <span>Campaign</span>
+              <strong>summer_sale</strong>
+              <small>2.3x worse than baseline</small>
+            </article>
+          </div>
+          <ol class="mini-funnel">
+            <li>
+              <span>Product page</span>
+              <strong>1,240</strong>
+            </li>
+            <li>
+              <span>Add to cart</span>
+              <strong>412</strong>
+            </li>
+            <li class="danger">
+              <span>Checkout</span>
+              <strong>189</strong>
+            </li>
+            <li>
+              <span>Trial started</span>
+              <strong>147</strong>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
